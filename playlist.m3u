@@ -10122,54 +10122,6 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.jiotv.com/
 https://jiotvmblive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_MOB/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-HINDI" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-HINDI
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-hin-2026/93e0d4ee03b34575bbf8f8a55824de63/index_6.m3u8
-
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-BANGLA" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-BANGLA
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp1/incagbsgallow-biggboss-ben-2026/d8b1f4b4b6ad493d845fb9669712ee6e/index_6.m3u8
-
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-KANNADA" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-KANNADA
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp1/incagbsgallow-biggboss-kan-2026/511768cd9dab414aa551e9d15da2202b/index_6.m3u8
-
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-MALAYALAM" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-MALAYALAM
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-mal-2026/28fdd2300bf04a60ac3c3318ff009886/index_6.m3u8
-
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-TELUGU" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-TELUGU
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-tel-2026/f129670ca03b4bb988c841f9bbdce777/index_6.m3u8
-
-#EXTINF:-1 tvg-name="Bigboss 24/7 live-TAMIL" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h.jpg" group-title="Hotstar Entertainment", Bigboss 24/7 live-TAMIL
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-tam-2026/0e8f0050df134b708ab297477fbf0e86/index_6.m3u8
-
 #EXTINF:-1 tvg-name="TATA IPL LIVE TV" tvg-logo="https://img10.hotstar.com/image/upload/sources/r1/cms/prod/5897/1782285865897-h.jpg" group-title="Hotstar Sports", TATA IPL LIVE TV
 #EXTVLCOPT:http-user-agent=Virat
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
@@ -10177,14 +10129,6 @@ https://live09p.hotstar.com/mp2/incagbsgallow-biggboss-tam-2026/0e8f0050df134b70
 #EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
 https://livetv.hotstar.com/out/v1/llg-tv-mum/1540072843_hindi_5e0a66fc/gec-india_hls_unencrypted/master-ap-1080-4.m3u8
-
-#EXTINF:-1 tvg-name="Savdhaan India: Crime 24/7" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3562/1788267743562-h.jpg" group-title="Hotstar Entertainment", Savdhaan India: Crime 24/7
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://livetv.hotstar.com/out/v1/llg-tv-mum/1540077800_hindi_7537fdaa/gec-india_hls_unencrypted/master-ap-1080-4.m3u8
 
 #EXTINF:-1 tvg-name="Star Sports Khel Digital" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h.jpg" group-title="Hotstar Sports", Star Sports Khel Digital
 #KODIPROP:inputstream=inputstream.adaptive
@@ -11436,54 +11380,6 @@ https://jcevents.hotstar.com/bpk-tv/JS_News18Kerala/JioHotstar/JS_News18Kerala.m
 #EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
 https://jcevents.hotstar.com/bpk-tv/JS_News18UPUttarakhand/JioHotstar/JS_News18UPUttarakhand.m3u8
-
-#EXTINF:-1 tvg-name="CTV IDC (HINDI)" tvg-logo="https://thumbs.dreamstime.com/b/no-signal-wallpaper-vibrant-error-message-retro-tv-screen-featuring-colorful-test-pattern-retro-tv-screen-illustration-404198661.jpg" group-title="Hotstar Other", CTV IDC (HINDI)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/f92cca8adaae6170c67bb51949afbb24_CTV/Fallback/index.m3u8
-
-#EXTINF:-1 tvg-name="CTV IDC (ENGLISH)" tvg-logo="https://thumbs.dreamstime.com/b/no-signal-wallpaper-vibrant-error-message-retro-tv-screen-featuring-colorful-test-pattern-retro-tv-screen-illustration-404198661.jpg" group-title="Hotstar Other", CTV IDC (ENGLISH)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/05a9b1b618f242b3da9d968215432a72_CTV/Fallback/index.m3u8
-
-#EXTINF:-1 tvg-name="CTV IDC (TAMIL)" tvg-logo="https://thumbs.dreamstime.com/b/no-signal-wallpaper-vibrant-error-message-retro-tv-screen-featuring-colorful-test-pattern-retro-tv-screen-illustration-404198661.jpg" group-title="Hotstar Other", CTV IDC (TAMIL)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/6c4aa2857af9dbaf5e7356737ebf4bb5_CTV/Fallback/index.m3u8
-
-#EXTINF:-1 tvg-name="CTV IDC (TELUGU)" tvg-logo="https://thumbs.dreamstime.com/b/no-signal-wallpaper-vibrant-error-message-retro-tv-screen-featuring-colorful-test-pattern-retro-tv-screen-illustration-404198661.jpg" group-title="Hotstar Other", CTV IDC (TELUGU)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/fbab6dccfbe54c4fb38ec3ff6291fdb3_CTV/Fallback/index.m3u8
-
-#EXTINF:-1 tvg-name="CTV IDC (KANNADA)" tvg-logo="https://thumbs.dreamstime.com/b/no-signal-wallpaper-vibrant-error-message-retro-tv-screen-featuring-colorful-test-pattern-retro-tv-screen-illustration-404198661.jpg" group-title="Hotstar Other", CTV IDC (KANNADA)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/305f6c39f663997943fadd41d113ac21_CTV/Fallback/index.m3u8
-
-#EXTINF:-1 tvg-name="LIVE EVENTS IPL (CTV)" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8763/1739203338763-a.jpg" group-title="Hotstar Sports", LIVE EVENTS IPL (CTV)
-#EXTVLCOPT:http-user-agent=Virat
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1792648778~acl=%2f*~id=8f07035ffcdefb46e889e5f4db2b0673~data=hdntl~hmac=c9eb4ea930abbc0ab112596d419c8bf65f681a423b4a21a9df9a17a196de72f1"}
-https://jcevents.hotstar.com/bpk-tv/e03bbf7688f4b14faa3782e78851c3d9_CTV/Fallback/index2.m3u8
 
 #EXTINF:-1 tvg-id="0-9-channel_1643519345" tvg-name="Zing USA" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-channel_1643519345/list/1920x1080listclean721faf534a79451fa714b25d2102de48.png" group-title="Zee5",Zing USA
 https://premiumplugx.me/jee/zee5.php/0-9-channel_1643519345.m3u8
